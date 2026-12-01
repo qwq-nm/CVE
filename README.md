@@ -22,6 +22,7 @@ where the finding was reproduced dynamically — `poc/` and `evidence/`.
 | [CVE14](CVE14/) | TOTOLINK EX200 | V5.2.3c.7200_B20190524 | CWE-121 unauthenticated stack overflow in MQTT topic handling (`cste_sub`) | 6.5 Medium | confirmed crash + PC control (emulation) |
 | [CVE15](CVE15/) | Tenda AC18 | V15.03.05.19 | CWE-78 unauthenticated command injection via `wans.policy.*` (netctrl → iptables) | 8.8 High | confirmed (emulation) |
 | [CVE16](CVE16/) | TOTOLINK EX200 | V5.2.3c.7200_B20190524 | CWE-306 unauthenticated `/tmp/loginAuth` removal degrades page auth (`setPasswordCfg`) | 6.4 Medium | partial: degradation dynamic, trigger static |
+| [CVE17](CVE17/) | Tenda AC6 | V15.03.05.16 | CWE-78 unauthenticated command injection in the ATE service (UDP 7329) | 8.8 High | confirmed (emulation) |
 
 Notes on evidence levels:
 
