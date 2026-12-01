@@ -1,0 +1,18 @@
+TOTOLINK EX200 V5.2.3c.7200 - /tmp/loginAuth gate
+Vendor lighttpd under qemu-mips-static in a private user+network namespace.
+Gate file toggled by hand (the setPasswordCfg trigger is static-only, see README).
+
+loginAuth=present   /home.asp    -> 302
+loginAuth=present   /config.dat  -> 302
+loginAuth=absent    /home.asp    -> 200
+loginAuth=absent    /config.dat  -> 404   (hook allowed the request; file absent in lab rootfs)
+loginAuth=restored  /home.asp    -> 302
+
+Static trace (system.so setPasswordCfg):
+  0x2c38 strcmp(admpass,"admin")
+  0x2c64 CsteSystem("rm -rf /tmp/loginAuth 2>/dev/null")
+  0x2b6c (old password ok) and 0x2ba0 (old password wrong) both branch to 0x2c3c
+lighttpd userloginAuth:
+  0x40eff8 stat64("/tmp/loginAuth"); missing -> 0x40f1c8 -> 0x40ec8c file-exists check -> allow
+
+Boundary: cstecgi.cgi end-to-end not executed (needs device runtime state).
