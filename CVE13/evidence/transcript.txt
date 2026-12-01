@@ -1,0 +1,10 @@
+TOTOLINK EX200 V5.2.3c.7200 - cstecgi.cgi broker redirection
+Loopback lab broker + emulated cstecgi.cgi, private netns.
+
+control   broker set, no message published   -> HTTP 200, benign/empty body
+reflect   broker publishes HELLO-FROM-BROKER -> HTTP 200, body == HELLO-FROM-BROKER
+          (byte-for-byte, two independent runs: 2026-11-26 and 2026-11-30)
+publish   device publishes under totolink/router/<topicurl> as itself
+port fixed 1883; non-1883 protocols not tested.
+
+Boundary: local emulation only; no physical device, no third-party host.

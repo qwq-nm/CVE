@@ -18,6 +18,8 @@ where the finding was reproduced dynamically — `poc/` and `evidence/`.
 | [CVE10](CVE10/) | D-Link DIR-820LW REVB | 2.03.B01 | CWE-121 pre-auth stack overflow in HNAP `GetDeviceSettings` element name | 8.1 High | confirmed crash + PC control (emulation) |
 | [CVE11](CVE11/) | Tenda AC6 | V15.03.05.16 | CWE-78 unauthenticated command injection via `fast_setting_internet_set` (WAN `mac`/`staticIp`) | 8.8 High | confirmed (emulation) |
 | [CVE12](CVE12/) | TOTOLINK EX200 | V5.2.3c.7200_B20190524 | CWE-787 unauthenticated global buffer overflow in `cstecgi.cgi` (`postapIpAddr`) | 6.5 Medium | confirmed conditional DoS (emulation) |
+| [CVE13](CVE13/) | TOTOLINK EX200 | V5.2.3c.7200_B20190524 | CWE-918 unauthenticated MQTT broker redirection with response reflection (SSRF) | 6.1 Medium | confirmed (emulation) |
+| [CVE14](CVE14/) | TOTOLINK EX200 | V5.2.3c.7200_B20190524 | CWE-121 unauthenticated stack overflow in MQTT topic handling (`cste_sub`) | 6.5 Medium | confirmed crash + PC control (emulation) |
 
 Notes on evidence levels:
 
