@@ -1,0 +1,9 @@
+Tenda AC18 V15.03.05.19 - wans.policy.* -> netctrl -> iptables -> system()
+Local QEMU MIPS user-mode chroot, vendor httpd / cfmd / netctrl.
+
+control  start=192.168.0.10 end=192.168.0.20  -> rc=0, marker=no,  --src-range literal (2/2)
+trigger  start=`touch /tmp/ac18-policy`      -> rc=0, marker=yes, execve keeps backticks (2/2)
+         iptables reports "Bad value for --src-range"; the injected command already ran
+kernel netfilter not present in L2 emulation; rule effectiveness not tested.
+
+Boundary: local emulation only; no physical device, no third-party host.
