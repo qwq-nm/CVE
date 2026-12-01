@@ -105,20 +105,26 @@ MIT — see `LICENSE`.
 
 ## Figures
 
-Official vendor / product / version pages (captured 2026-11-30; screenshots keep the browser address bar and page title):
+Dynamic run (vendor `cstecgi.cgi` under qemu-mips-static with gdb-multiarch, private netns):
 
-![Figure 1](evidence/vendor-01-global-home.png)
+![Figure 1](evidence/terminal-postapipaddr.png)
 
-*Figure 1 — TOTOLINK global site (totolink.net).*
+*Figure 1 — control `127.0.0.3` leaves `mac_md5="00"`/`upd=0`; trigger `40*A+40*M+8*U` leaves `mac=0x4d4d4d4d` and `upd=0x55555555`; the 262144-byte value faults in libc `strcpy` (`pc=0x2b31dd0c`, `ra=0x406d64`).*
 
-![Figure 2](evidence/vendor-02-ex200-product.png)
+Official vendor / product / version pages (captured 2026-11-30):
 
-*Figure 2 — TOTOLINK EX200 product page (totolink.vn).*
+![Figure 2](evidence/vendor-01-global-home.png)
 
-![Figure 3](evidence/vendor-03-support-download.png)
+*Figure 2 — TOTOLINK global site.*
 
-*Figure 3 — EX200 support/download page: firmware VN_V5.2.3c.7200_B20190524.*
+![Figure 3](evidence/vendor-02-ex200-product.png)
 
-![Figure 4](evidence/vendor-04-download-center.png)
+*Figure 3 — TOTOLINK EX200 product page.*
 
-*Figure 4 — TOTOLINK download center: EX200.*
+![Figure 4](evidence/vendor-03-support-download.png)
+
+*Figure 4 — EX200 support/download page: firmware VN_V5.2.3c.7200_B20190524.*
+
+![Figure 5](evidence/vendor-04-download-center.png)
+
+*Figure 5 — TOTOLINK download center: EX200.*
