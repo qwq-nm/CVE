@@ -12,12 +12,12 @@
 | **Attack vector** | Adjacent network (HTTP management interface) |
 | **Impact** | Stack corruption in the root httpd; saved return address reachable; denial of service confirmed |
 | **Status** | Confirmed (fixture: vendor `httpd`, libCfm `GetValue` stubbed to the analysed original behaviour) |
-| **CVE ID** | *Prepared — submission held to 2026-12-02 (same root cause as CVE19, batch discipline)* |
+| **CVE ID** | *Requested — VulDB submission 1129706 (2026-12-01)* |
 | **Disclosure** | Public advisory (this repository) |
 
 > **Batch note.** This is another instance of the `libCfm.so GetValue` unbounded-copy
-> primitive already reported as CVE19 (`formGetPortStatus`). Per the project's
-> same-root-cause batch rule it is **not** submitted on the same day as CVE19.
+> primitive already reported as CVE19 (`formGetPortStatus`). It was submitted on the
+> same day after an explicit operator decision; duplicate/merge risk is acknowledged.
 >
 > **Fixture note.** The chroot has no `cfmd`, so `GetValue` is a shim that reimplements
 > the analysed original (`libCfm.so 0x3a38` → `0x3c78 strcpy(dest, value)`); the stored
