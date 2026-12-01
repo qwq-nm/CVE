@@ -1,0 +1,9 @@
+TOTOLINK EX200 V5.2.3c.7200_B20190524 - cstecgi.cgi postapIpAddr
+Local QEMU MIPS user-mode chroot, vendor cstecgi.cgi + firmware lighttpd.
+
+control  postapIpAddr=127.0.0.3            -> normal response
+partial  postapIpAddr=40*A + 40*M + 8*U    -> mac_md5 all "M", upd[0..7] = "U"
+crash    postapIpAddr=262144*Z             -> SIGSEGV inside libc strcpy (2/2)
+No saved-return-address control observed; no code execution claimed.
+
+Boundary: local emulation only; no physical device, no WAN-side test.

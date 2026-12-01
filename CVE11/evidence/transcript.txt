@@ -1,0 +1,12 @@
+Tenda AC6 V15.03.05.16 - fast_setting_internet_set
+Local QEMU MIPS user-mode chroot, vendor httpd + uClibc.
+
+control  mac=00:11:22:33:44:55                -> 200, only a well-formed ifconfig line
+control  GET /goform/getWanParameters no Cookie -> 302 (prefix bypass is specific)
+trigger  mac=1;touch /tmp/ac6-wan-marker;     -> 200
+         qemu -strace: execve("/bin/sh", {"sh","-c","...ifconfig ... hw ether 1;touch ..."})
+         marker file present after the request
+static   netWanType=1&staticIp=1;touch ...     -> 200, same execve capture
+httpd stayed alive for all runs.
+
+Boundary: local emulation only; no physical device, no WAN-side test.
