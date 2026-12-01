@@ -8,3 +8,5 @@ publish   device publishes under totolink/router/<topicurl> as itself
 port fixed 1883; non-1883 protocols not tested.
 
 Boundary: local emulation only; no physical device, no third-party host.
+
+Reproduced 2026-12-01: cstecgi.cgi CONNECT/SUBSCRIBE -> broker PUBLISH {"proof":"sioth_reflect_20261201"} -> HTTP 200 body 34 bytes, byte-identical.

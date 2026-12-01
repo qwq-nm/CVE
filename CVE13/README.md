@@ -119,20 +119,26 @@ MIT — see `LICENSE`.
 
 ## Figures
 
-Official vendor / product / version pages (captured 2026-11-30; screenshots keep the browser address bar and page title):
+Dynamic run (vendor `cstecgi.cgi` + a loopback broker answering on the response topic):
 
-![Figure 1](evidence/vendor-01-global-home.png)
+![Figure 1](evidence/terminal-mqtt-reflect.png)
 
-*Figure 1 — TOTOLINK global site (totolink.net).*
+*Figure 1 — the unauthenticated request makes the device CONNECT/SUBSCRIBE to the attacker-chosen broker (`127.0.0.2:1883`); the broker PUBLISHes `{"proof":"sioth_reflect_20261201"}` on `totolink/router/s5/rce/R` and the device returns it verbatim as the HTTP response body (`Content-Length: 34`).*
 
-![Figure 2](evidence/vendor-02-ex200-product.png)
+Official vendor / product / version pages (captured 2026-11-30):
 
-*Figure 2 — TOTOLINK EX200 product page (totolink.vn).*
+![Figure 2](evidence/vendor-01-global-home.png)
 
-![Figure 3](evidence/vendor-03-support-download.png)
+*Figure 2 — TOTOLINK global site.*
 
-*Figure 3 — EX200 support/download page: firmware VN_V5.2.3c.7200_B20190524.*
+![Figure 3](evidence/vendor-02-ex200-product.png)
 
-![Figure 4](evidence/vendor-04-download-center.png)
+*Figure 3 — TOTOLINK EX200 product page.*
 
-*Figure 4 — TOTOLINK download center: EX200.*
+![Figure 4](evidence/vendor-03-support-download.png)
+
+*Figure 4 — EX200 support/download page: firmware VN_V5.2.3c.7200_B20190524.*
+
+![Figure 5](evidence/vendor-04-download-center.png)
+
+*Figure 5 — TOTOLINK download center: EX200.*
