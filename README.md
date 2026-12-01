@@ -25,6 +25,7 @@ where the finding was reproduced dynamically — `poc/` and `evidence/`.
 | [CVE17](CVE17/) | Tenda AC6 | V15.03.05.16 | CWE-78 unauthenticated command injection in the ATE service (UDP 7329) | 8.8 High | confirmed (emulation) |
 | [CVE18](CVE18/) | TOTOLINK EX200 | V5.2.3c.7200_B20190524 | CWE-121 unauthenticated stack overflow in `setWiFiRepeaterConfig` (`apcliKey`, WEP branch) | 6.5 Medium | static only — dynamic not reproduced |
 | [CVE19](CVE19/) | Tenda AC18 | V15.03.05.19(6318) | CWE-121 pre-auth stack overflow in `formGetPortStatus` (`wan.ipv6.en`) | 8.1 High | confirmed crash + PC control (fixture) |
+| [CVE20](CVE20/) | Tenda AC18 | V15.03.05.19(6318) | CWE-121 pre-auth stack overflow in `formGetSysToolDDNS` (`adv.ddns1.pwd`) | 8.1 High | confirmed crash (fixture); submission held to 2026-12-02 |
 
 Notes on evidence levels:
 
