@@ -111,3 +111,23 @@ Liu Puzhennan (@qwq-nm), Chen Hui.
 ## 9. License
 
 MIT — see `LICENSE`.
+
+## Figures
+
+Official vendor / product / version pages (captured 2026-11-30, screenshots keep the browser address bar and page title):
+
+![Figure 1](evidence/vendor-01-product-page.png)
+
+*Figure 1 — Tenda official site: AC6 product/support page.*
+
+![Figure 2](evidence/vendor-02-firmware-v15.03.05.16.png)
+
+*Figure 2 — Tenda AC6 V1.0 support page listing firmware V15.03.05.16.*
+
+![Figure 3](evidence/vendor-03-firmware-detail.png)
+
+*Figure 3 — Tenda firmware detail page: V15.03.05.16.*
+
+![Figure 4](evidence/vendor-04-download-name.png)
+
+*Figure 4 — Tenda download page: firmware file name US_AC6V1.0BR_V15.03.05.16_multi_TD01.*

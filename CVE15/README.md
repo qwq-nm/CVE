@@ -99,3 +99,19 @@ Liu Puzhennan (@qwq-nm), Chen Hui.
 ## 9. License
 
 MIT — see `LICENSE`.
+
+## Figures
+
+Official vendor / product / version pages (captured 2026-11-30, screenshots keep the browser address bar and page title):
+
+![Figure 1](evidence/vendor-01-product-page.png)
+
+*Figure 1 — Tenda official site: AC18 product page.*
+
+![Figure 2](evidence/vendor-02-download-center.png)
+
+*Figure 2 — Tenda download center: AC18, V15.03.05.19.*
+
+![Figure 3](evidence/vendor-03-firmware-detail.png)
+
+*Figure 3 — Tenda firmware detail page: AC18 V15.03.05.19.*

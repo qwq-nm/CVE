@@ -121,3 +121,19 @@ Liu Puzhennan (@qwq-nm), Chen Hui.
 ## 10. License
 
 MIT — see `LICENSE`.
+
+## Figures
+
+Official vendor / product / version pages (captured 2026-11-30, screenshots keep the browser address bar and page title):
+
+![Figure 1](evidence/vendor-01-support-version.png)
+
+*Figure 1 — D-Link official support page: DIR-820LW REVB, firmware 2.03.B01 (TC).*
+
+![Figure 2](evidence/vendor-02-product-revb.png)
+
+*Figure 2 — D-Link official support page: DIR-820LW REVB product entry.*
+
+![Figure 3](evidence/vendor-03-cn-product.png)
+
+*Figure 3 — D-Link China support site: DIR-820LW product page.*

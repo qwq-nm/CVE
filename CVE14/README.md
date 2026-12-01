@@ -98,3 +98,23 @@ Liu Puzhennan (@qwq-nm), Chen Hui.
 ## 9. License
 
 MIT — see `LICENSE`.
+
+## Figures
+
+Official vendor / product / version pages (captured 2026-11-30; screenshots keep the browser address bar and page title):
+
+![Figure 1](evidence/vendor-01-global-home.png)
+
+*Figure 1 — TOTOLINK global site (totolink.net).*
+
+![Figure 2](evidence/vendor-02-ex200-product.png)
+
+*Figure 2 — TOTOLINK EX200 product page (totolink.vn).*
+
+![Figure 3](evidence/vendor-03-support-download.png)
+
+*Figure 3 — EX200 support/download page: firmware VN_V5.2.3c.7200_B20190524.*
+
+![Figure 4](evidence/vendor-04-download-center.png)
+
+*Figure 4 — TOTOLINK download center: EX200.*
