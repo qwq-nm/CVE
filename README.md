@@ -34,6 +34,12 @@ Notes on evidence levels:
 
 All five advisories added in November 2026 (CVE5–CVE9) were submitted to VulDB between
 2026-10-30 and 2026-11-03 (entries 1071896, 1067945, 1071804, 1067949, 1066878).
+
+The December 2026 advisories were submitted to VulDB on 2026-12-01 and are awaiting
+moderation: CVE10 → 1129621, CVE11 → 1129626, CVE12 → 1129627, CVE13 → 1129628,
+CVE14 → 1129629, CVE15 → 1129630. A seventh entry (TOTOLINK EX200 `formLoginAuth.htm`
+stack overflow, repository `totolink-ex200-formlogin-overflow`) was submitted the same
+day as entry 1129619.
 VulDB moderation takes weeks and entries stay non-public until accepted, so a site
 search will not find them yet.
 
