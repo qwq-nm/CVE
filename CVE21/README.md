@@ -12,7 +12,7 @@
 | **Attacker vector** | Adjacent network (HTTP management interface) |
 | **Impact** | Stack corruption in the root httpd; 48-byte buffer; saved return address reachable |
 | **Status** | Confirmed in fixture (vendor httpd; libCfm GetValue stubbed to the analysed behaviour) |
-| **CVE ID** | *Prepared — not submitted (same root cause as CVE19/CVE20)* |
+| **CVE ID** | *Prepared — submission blocked by VulDB rate limit (2026-12-01); will submit after moderation clears* |
 | **Disclosure** | Public advisory (this repository) |
 
 > **Batch note.** Third instance of the `libCfm.so GetValue` unbounded-copy primitive
