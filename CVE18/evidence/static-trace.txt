@@ -1,0 +1,19 @@
+TOTOLINK EX200 V5.2.3c.7200 - wireless.so setWiFiRepeaterConfig (static)
+
+0x3f54  addiu sp,sp,-0x208        frame
+0x3f58  sw ra,0x204(sp)           saved return address
+0x46ec  strncmp(apcliAuthMode,"NONE",5)
+0x4738  strncmp(apcliAuthMode,"WEP",4)   -> only WEP* reaches the copies
+0x4768  strlen(apcliKey) -> s0
+0x47ec  bne keyFormat,1
+0x4820  string_to_hex(apcliKey, sp+0x198, strlen(apcliKey))   keyFormat==1 path
+0x4864  strcpy(sp+0x198, apcliKey)                            keyFormat!=1 path
+0x4bc8  lw ra,0x204(sp)           epilogue (no canary)
+
+distance: sp+0x198 -> saved ra sp+0x204 = 108 bytes
+=> 109+ byte key (strcpy) or 218+ hex chars (string_to_hex) reach saved ra
+
+Dynamic attempt (2026-12-01): cstecgi.cgi and cste_sub accepted the request/MQTT
+message but did not reach the WEP branch (no WLAN interface in the chroot);
+control topic with a long last segment still crashed (si_addr=0x42424242),
+so delivery was verified.  No crash was observed for the apcliKey payloads.
