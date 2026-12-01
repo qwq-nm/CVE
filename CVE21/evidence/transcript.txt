@@ -1,0 +1,10 @@
+Tenda AC18 V15.03.05.19(6318) - formGetDhcpServer GetValue overflow
+Vendor httpd under qemu-arm-static; libCfm GetValue stubbed to the analysed
+original (0x3a38 -> 0x3c78 strcpy, no destination bound).
+
+control  dhcps.start = "0"      -> GetDhcpServer 200, httpd alive
+trigger  dhcps.start = 600 x A  -> GetDhcpServer 200, httpd dead
+         --- SIGSEGV {si_signo=SIGSEGV, si_code=1, si_addr=0x41414140} ---
+
+sink: formGetDhcpServer 0x886b4; buffer fp-0x30 (48 bytes)
+batch: third GetValue instance (CVE19/20) -> not submitted

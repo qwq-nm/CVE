@@ -26,6 +26,7 @@ where the finding was reproduced dynamically — `poc/` and `evidence/`.
 | [CVE18](CVE18/) | TOTOLINK EX200 | V5.2.3c.7200_B20190524 | CWE-121 unauthenticated stack overflow in `setWiFiRepeaterConfig` (`apcliKey`, WEP branch) | 6.5 Medium | static only — dynamic not reproduced |
 | [CVE19](CVE19/) | Tenda AC18 | V15.03.05.19(6318) | CWE-121 pre-auth stack overflow in `formGetPortStatus` (`wan.ipv6.en`) | 8.1 High | confirmed crash + PC control (fixture) |
 | [CVE20](CVE20/) | Tenda AC18 | V15.03.05.19(6318) | CWE-121 pre-auth stack overflow in `formGetSysToolDDNS` (`adv.ddns1.pwd`) | 8.1 High | confirmed crash (fixture); submission held to 2026-12-02 |
+| [CVE21](CVE21/) | Tenda AC18 | V15.03.05.19(6318) | CWE-121 pre-auth stack overflow in `formGetDhcpServer` (`dhcps.start`) | 8.1 High | confirmed crash (fixture); not submitted (same root cause) |
 
 Notes on evidence levels:
 
