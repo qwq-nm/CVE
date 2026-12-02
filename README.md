@@ -28,6 +28,7 @@ where the finding was reproduced dynamically — `poc/` and `evidence/`.
 | [CVE20](CVE20/) | Tenda AC18 | V15.03.05.19(6318) | CWE-121 pre-auth stack overflow in `formGetSysToolDDNS` (`adv.ddns1.pwd`) | 8.1 High | confirmed crash (fixture); submission held to 2026-12-02 |
 | [CVE21](CVE21/) | Tenda AC18 | V15.03.05.19(6318) | CWE-121 pre-auth stack overflow in `formGetDhcpServer` (`dhcps.start`) | 8.1 High | confirmed crash (fixture); not submitted (same root cause) |
 | [CVE22](CVE22/) | Tenda AC18 | V15.03.05.19(6318) | CWE-78 pre-auth command injection in `SetIPTVCfg` (`list`/`vlanId`) | 8.8 High | confirmed at sink (fixture); submission blocked by VulDB rate limit |
+| [CVE23](CVE23/) | Tenda AC18 | V15.03.05.19(6318) | CWE-78 pre-auth command injection in `WriteFacMac` (`mac`) | 8.8 High | confirmed at sink (fixture); submission blocked by VulDB rate limit |
 
 Notes on evidence levels:
 
