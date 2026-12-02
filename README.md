@@ -31,6 +31,7 @@ where the finding was reproduced dynamically — `poc/` and `evidence/`.
 | [CVE23](CVE23/) | Tenda AC18 | V15.03.05.19(6318) | CWE-78 pre-auth command injection in `WriteFacMac` (`mac`) | 8.8 High | confirmed at sink (fixture); submission blocked by VulDB rate limit |
 | [CVE24](CVE24/) | Tenda AC18 | V15.03.05.19(6318) | CWE-121 pre-auth stack overflow in `SetPptpServerCfg` (`startIp`/`endIp`) | 8.1 High | confirmed crash + PC control; queued (one AC18 per day) |
 | [CVE25](CVE25/) | Tenda AC6 | V15.03.05.16 | CWE-121 pre-auth stack overflow in `SetPptpServerCfg` (`startIp`/`endIp`) | 8.1 High | confirmed crash + PC control; cross-model variant of CVE24, queued |
+| [CVE26](CVE26/) | Tenda AC15 | V15.03.05.19 | CWE-121 pre-auth stack overflow in `WifiWpsOOB` (`index`) | 8.1 High | confirmed crash + PC control; queued |
 
 Notes on evidence levels:
 

