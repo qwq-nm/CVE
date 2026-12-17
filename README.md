@@ -41,6 +41,7 @@ where the finding was reproduced dynamically — `poc/` and `evidence/`.
 | [CVE33](CVE33/) | Tenda AC6 | V15.03.05.16 | CWE-121 pre-auth stack overflow in `formGetPortStatus` (`wan.ipv6.en`) | 8.1 High | confirmed crash (fixture); cross-model variant of CVE19; submitted 2026-12-17 |
 | [CVE34](CVE34/) | Tenda AC15 | V15.03.05.19 | CWE-121 pre-auth stack overflow in `formGetDhcpServer` (`dhcps.start`) | 8.1 High | confirmed crash (fixture); cross-model variant of CVE21; submitted 2026-12-17 |
 | [CVE35](CVE35/) | Tenda AC15 | V15.03.05.19 | CWE-121 pre-auth stack overflow in `formGetSysToolDDNS` (`adv.ddns1.pwd`) | 8.1 High | confirmed crash (fixture); cross-model variant of CVE20; submitted 2026-12-17 |
+| [CVE36](CVE36/) | Tenda AC15 | V15.03.05.19 | CWE-121 pre-auth stack overflow in `formGetPortStatus` (`wan.ipv6.en`) | 8.1 High | confirmed crash (fixture); cross-model variant of CVE19; submitted 2026-12-17 |
 
 Notes on evidence levels:
 
