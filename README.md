@@ -37,6 +37,7 @@ where the finding was reproduced dynamically — `poc/` and `evidence/`.
 | [CVE29](CVE29/) | Tenda AC18 | V15.03.05.19(6318) | CWE-121 pre-auth stack overflow in `WifiWpsOOB` (`index`) | 8.1 High | confirmed crash + PC control; cross-model variant of CVE26; submitted 2026-12-17 |
 | [CVE30](CVE30/) | Tenda AC6 | V15.03.05.16 | CWE-121 pre-auth stack overflow in `WifiWpsOOB` (`index`) | 8.1 High | confirmed crash + PC control; cross-model variant of CVE26; submitted 2026-12-17 |
 | [CVE31](CVE31/) | Tenda AC6 | V15.03.05.16 | CWE-121 pre-auth stack overflow in `formGetDhcpServer` (`dhcps.start`) | 8.1 High | confirmed crash (fixture); cross-model variant of CVE21; submitted 2026-12-17 |
+| [CVE32](CVE32/) | Tenda AC6 | V15.03.05.16 | CWE-121 pre-auth stack overflow in `formGetSysToolDDNS` (`adv.ddns1.pwd`) | 8.1 High | confirmed crash (fixture); cross-model variant of CVE20; submitted 2026-12-17 |
 
 Notes on evidence levels:
 
