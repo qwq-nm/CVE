@@ -34,6 +34,7 @@ where the finding was reproduced dynamically — `poc/` and `evidence/`.
 | [CVE26](CVE26/) | Tenda AC15 | V15.03.05.19 | CWE-121 pre-auth stack overflow in `WifiWpsOOB` (`index`) | 8.1 High | confirmed crash + PC control; queued |
 | [CVE27](CVE27/) | Tenda AC15 | V15.03.05.19 | CWE-121 pre-auth stack overflow in `SetPptpServerCfg` (`startIp`/`endIp`) | 8.1 High | confirmed crash + PC control; submitted 2026-12-17 |
 | [CVE28](CVE28/) | Tenda AC6 | V15.03.05.16 | CWE-78 pre-auth command injection in `SetIPTVCfg` (`list`/`vlanId`) | 8.8 High | confirmed at sink; cross-model variant of CVE22; submitted 2026-12-17 |
+| [CVE29](CVE29/) | Tenda AC18 | V15.03.05.19(6318) | CWE-121 pre-auth stack overflow in `WifiWpsOOB` (`index`) | 8.1 High | confirmed crash + PC control; cross-model variant of CVE26; submitted 2026-12-17 |
 
 Notes on evidence levels:
 
