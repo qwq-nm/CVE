@@ -43,6 +43,7 @@ where the finding was reproduced dynamically — `poc/` and `evidence/`.
 | [CVE35](CVE35/) | Tenda AC15 | V15.03.05.19 | CWE-121 pre-auth stack overflow in `formGetSysToolDDNS` (`adv.ddns1.pwd`) | 8.1 High | confirmed crash (fixture); cross-model variant of CVE20; submitted 2026-12-17 |
 | [CVE36](CVE36/) | Tenda AC15 | V15.03.05.19 | CWE-121 pre-auth stack overflow in `formGetPortStatus` (`wan.ipv6.en`) | 8.1 High | confirmed crash (fixture); cross-model variant of CVE19; submitted 2026-12-17 |
 | [CVE37](CVE37/) | TOTOLINK EX200 | V5.2.3c.7200_B20190524 | CWE-121 pre-auth stack overflow in `setCSTEInfo` (`aptopicurl`) | 6.5 Medium | confirmed saved-RA control; submitted 2026-12-17 |
+| [CVE38](CVE38/) | Tenda AC9 | V15.03.05.14 | CWE-121 pre-auth stack overflow in `WifiWpsOOB` (`index`) | 8.1 High | confirmed crash + PC control; cross-model variant of CVE26; submitted 2026-12-17 |
 
 Notes on evidence levels:
 

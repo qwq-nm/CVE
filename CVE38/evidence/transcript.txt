@@ -1,0 +1,5 @@
+Tenda AC9 V15.03.05.14 - WifiWpsOOB index sprintf overflow
+Vendor httpd under qemu-arm-static -strace, private netns.
+
+control  index=1   -> http 200, httpd alive
+i36      A*36      -> http 200, httpd dead, si_addr=0x41414140
